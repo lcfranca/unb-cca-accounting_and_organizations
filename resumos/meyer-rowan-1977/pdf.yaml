@@ -1,0 +1,6 @@
+input-files:
+  - meyer-rowan-1977.md
+output-file: meyer-rowan-1977.pdf
+to: pdf
+pdf-engine: pdflatex
+citeproc: true

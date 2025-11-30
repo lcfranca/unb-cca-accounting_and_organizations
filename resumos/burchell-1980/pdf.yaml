@@ -1,0 +1,6 @@
+input-files:
+  - burchell-1980.md
+output-file: burchell-1980.pdf
+to: pdf
+pdf-engine: pdflatex
+citeproc: true

@@ -1,0 +1,6 @@
+input-files:
+  - desacoplamento-ant.md
+output-file: desacoplamento-ant.pdf
+to: pdf
+pdf-engine: pdflatex
+citeproc: true

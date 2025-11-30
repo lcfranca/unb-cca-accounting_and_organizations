@@ -1,0 +1,6 @@
+input-files:
+  - potter-2005.md
+output-file: potter-2005.pdf
+to: pdf
+pdf-engine: pdflatex
+citeproc: true

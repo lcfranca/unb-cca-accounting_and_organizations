@@ -1,0 +1,6 @@
+input-files:
+  - dimaggio-powell-1983.md
+output-file: dimaggio-powell-1983.pdf
+to: pdf
+pdf-engine: pdflatex
+citeproc: true

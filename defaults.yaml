@@ -1,0 +1,11 @@
+cite-method: citeproc
+citeproc: true
+embed-resources: true
+file-scope: false
+from: markdown
+highlight-style: pygments
+reference-location: block
+resource-path: []
+standalone: true
+top-level-division: default
+verbosity: INFO

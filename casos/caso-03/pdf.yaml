@@ -1,0 +1,6 @@
+input-files:
+  - caso-03.md
+output-file: caso-03.pdf
+to: pdf
+pdf-engine: pdflatex
+citeproc: true
